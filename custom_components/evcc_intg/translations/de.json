@@ -68,6 +68,8 @@
       "smartcostactive": {"name": "Smartes Netzladen"},
       "vehicledetectionactive": {"name": "Fahrzeugerkennung"},
       "batterygridchargeactive": {"name": "Hausbatterie: Netzladen"},
+      "batterybuffered": {"name": "Hausbatterie: Puffer erreicht"},
+      "batterystart": {"name": "Hausbatterie: Start-SoC erreicht"},
       "vehicleclimateractive": {"name": "Fahrzeug Klimatisierung"},
       "vehiclewelcomeactive": {"name": "Fahrzeug Willkommensfunktion"},
       "planactive": {"name": "Plan aktiviert"},

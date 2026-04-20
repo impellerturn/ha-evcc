@@ -68,6 +68,8 @@
       "smartcostactive": {"name": "Smart Grid Charging"},
       "vehicledetectionactive": {"name": "Vehicle detection"},
       "batterygridchargeactive": {"name": "Home-Battery: grid charging"},
+      "batterybuffered": {"name": "Home-Battery: buffer reached"},
+      "batterystart": {"name": "Home-Battery: start SoC reached"},
       "vehicleclimateractive": {"name": "Vehicle Air Conditioning"},
       "vehiclewelcomeactive": {"name": "Vehicle Welcome function"},
       "planactive": {"name": "Plan activated"},

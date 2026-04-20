@@ -221,6 +221,14 @@ class Tag(ApiKey, Enum):
     # batteryGridChargeLimit: ??
     BATTERYGRIDCHARGELIMIT = ApiKey(json_key="batteryGridChargeLimit", type=EP_TYPE.SITE, write_key="batterygridchargelimit")
 
+    # batteryBuffered: true when battery SoC > bufferSoc (battery power may serve loadpoints)
+    # Exposed by evcc >= patched build (site.publish(keys.BatteryBuffered, ...))
+    BATTERYBUFFERED = ApiKey(json_key="batteryBuffered", type=EP_TYPE.SITE)
+
+    # batteryStart: true when battery SoC >= bufferStartSoc (PV-surplus charging may start)
+    # Exposed by evcc >= patched build (site.publish(keys.BatteryStart, ...))
+    BATTERYSTART = ApiKey(json_key="batteryStart", type=EP_TYPE.SITE)
+
     FORECAST_GRID = ApiKey(entity_key="forecast_grid", json_key="forecast", type=EP_TYPE.SITE)
     FORECAST_SOLAR = ApiKey(entity_key="forecast_solar", json_key="forecast", type=EP_TYPE.SITE)
     FORECAST_FEEDIN = ApiKey(entity_key="forecast_feedin", json_key="forecast", type=EP_TYPE.SITE)

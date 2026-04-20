@@ -181,6 +181,20 @@ BINARY_ENTITIES = [
         entity_category=EntityCategory.DIAGNOSTIC,
         device_class=None
     ),
+    ExtBinarySensorEntityDescription(
+        tag=Tag.BATTERYBUFFERED,
+        key=Tag.BATTERYBUFFERED.json_key,
+        icon="mdi:home-battery",
+        icon_off="mdi:home-battery-outline",
+        device_class=None
+    ),
+    ExtBinarySensorEntityDescription(
+        tag=Tag.BATTERYSTART,
+        key=Tag.BATTERYSTART.json_key,
+        icon="mdi:battery-check",
+        icon_off="mdi:battery-alert-variant-outline",
+        device_class=None
+    ),
 ]
 BINARY_ENTITIES_PER_CIRCUIT = [
     ExtBinarySensorEntityDescriptionStub(
